@@ -11,7 +11,7 @@ rank,a,b,dist,mirror,exact,verdict
 9,Russian_Blue_7.jpg,Russian_Blue_188.jpg,6,False,False,same
 10,British_Shorthair_120.jpg,British_Shorthair_175.jpg,19,False,False,series
 11,British_Shorthair_130.jpg,Russian_Blue_68.jpg,25,False,False,different
-12,leonberger_145.jpg,leonberger_146.jpg,26,False,False,different
+12,leonberger_145.jpg,leonberger_146.jpg,26,False,False,series
 13,British_Shorthair_93.jpg,Russian_Blue_199.jpg,28,False,False,different
 14,Russian_Blue_127.jpg,Russian_Blue_160.jpg,28,True,False,different
 15,Russian_Blue_127.jpg,Russian_Blue_260.jpg,28,True,False,different
