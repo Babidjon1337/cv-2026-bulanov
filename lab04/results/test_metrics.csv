@@ -1,0 +1,13 @@
+class,precision,recall,f1,support,model
+British_Shorthair,0.9583,0.8214,0.8846,28.0,baseline
+Russian_Blue,0.8485,0.9655,0.9032,29.0,baseline
+beagle,1.0,1.0,1.0,30.0,baseline
+leonberger,1.0,1.0,1.0,28.0,baseline
+macro,0.9517,0.9467,0.947,115.0,baseline
+accuracy,0.9478,0.9478,0.9478,115.0,baseline
+British_Shorthair,1.0,0.9643,0.9818,28.0,gradual_aug
+Russian_Blue,0.9667,1.0,0.9831,29.0,gradual_aug
+beagle,1.0,1.0,1.0,30.0,gradual_aug
+leonberger,1.0,1.0,1.0,28.0,gradual_aug
+macro,0.9917,0.9911,0.9912,115.0,gradual_aug
+accuracy,0.9913,0.9913,0.9913,115.0,gradual_aug
